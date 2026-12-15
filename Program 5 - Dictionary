@@ -1,0 +1,21 @@
+std = { "Name" : "Nikki", "Department" : "Computer Science", "Age" : 18, "Marks" : 90}
+print("Student Details:")
+print(std)
+print("\n Student Name :",std["Name"])
+std["City"]="Salem"
+print("\n After Adding City :")
+print(std)
+std["Age"]=95
+print("\n After Updating Marks :",std)
+std.pop("Age")
+print("\n After deleting Age :",std)
+print("\nkeys : ",std.keys())
+print("Values : ",std.values())
+print("items : ",std.items())
+print("Length : ",len(std))
+print("\n Is the std present?","Name" in std)
+n_std = std.copy()
+print("\n Copied Dictinary : ",n_std)
+n_std.clear()
+print("\n After clearing :",n_std)
+
