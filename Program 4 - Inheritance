@@ -1,0 +1,21 @@
+class stud:
+    def getStudDet(self):
+        self.rollno = int(input(" ENTER THE ROLL NUMBER : "))
+        self.name = input(" ENTER NAME : ")
+        self.phy = int(input(" ENTER YOUR MARKS : "))
+        self.che = int(input(" ENTER YOUR MARKS : "))
+        self.mat = int(input(" ENTER YOUR MARKS : "))
+
+class SDet(stud):
+    def printRes(self):
+        self.percentage = (int)(self.phy+self.che+self.mat)/300*100
+        print(self.name,self.rollno,self.percentage)
+
+S1=SDet()
+S1.getStudDet()
+print(" RESULT : ")
+S1.printRes()
+if(S1.percentage>70 and S1.percentage<90):
+    S1.phy+=9
+print(" RESULT AFTER ADDING GRACE MARKS ! ")
+S1.printRes() 
